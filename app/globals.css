@@ -507,18 +507,37 @@ a {
   }
 }
 
+/* =================================
+   メインコンテンツ＋右側広告レイアウト
+================================= */
+
+.site-layout {
+  display: grid;
+
+  /* 左側：メインコンテンツ、右側：広告 */
+  grid-template-columns:
+    minmax(0, 1fr)
+    clamp(160px, 22vw, 350px);
+
+  gap: clamp(12px, 2vw, 32px);
+
+  width: min(1542px, calc(100% - 48px));
+  margin: 0 auto;
+
+  align-items: start;
+  box-sizing: border-box;
+}
+
 /* A8 お名前.com 広告 */
 .floating-ad {
-  position: fixed;
-  top: 50%;
-  right: 20px;
-  transform: translateY(-50%);
-  z-index: 9999;
+  position: static;
+  width: 100%;
+  max-width: 350px;
+  margin-top: 144px;
 
-  width: 350px;
   background: #ffffff;
   border-radius: 6px;
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
   overflow: hidden;
 }
 
@@ -533,15 +552,25 @@ a {
   display: block;
 }
 
-.floating-ad a img {
+.floating-ad .ad-banner {
   display: block;
-  width: 350px;
-  height: 80px;
-  max-width: 100%;
+  width: 100%;
+  height: auto;
 }
 
-/* ブラウザの表示領域が1500px以下なら広告を非表示 */
-@media (max-width: 1500px) {
+.floating-ad .ad-tracking {
+  display: block;
+  width: 1px;
+  height: 1px;
+}
+
+/* 画面幅が1100px以下なら広告を非表示 */
+@media (max-width: 1100px) {
+  .site-layout {
+    display: block;
+    width: 100%;
+  }
+
   .floating-ad {
     display: none;
   }

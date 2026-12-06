@@ -28,7 +28,8 @@ const strengths = [
 
 export default function HomePage() {
   return (
-    <>
+    <div className="site-layout">
+      
       <main className="site-shell">
       <header className="site-header">
         <a href="#" className="brand" aria-label="Arqlium home">
