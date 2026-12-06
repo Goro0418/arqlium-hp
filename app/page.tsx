@@ -28,7 +28,8 @@ const strengths = [
 
 export default function HomePage() {
   return (
-    <main className="site-shell">
+    <>
+      <main className="site-shell">
       <header className="site-header">
         <a href="#" className="brand" aria-label="Arqlium home">
           Arql<span>ium</span>
@@ -171,5 +172,32 @@ export default function HomePage() {
         <p>© 2026 Arqlium. All rights reserved.</p>
       </footer>
     </main>
+
+    {/* A8 お名前.com 広告 */}
+    <aside className="floating-ad" aria-label="広告">
+      <div className="ad-label">PR</div>
+
+      <a
+        href="https://px.a8.net/svt/ejp?a8mat=4B1N9S+2JORXU+50+2HJT3L"
+        target="_blank"
+        rel="nofollow sponsored noopener noreferrer"
+      >
+        <img
+          src="https://www21.a8.net/svt/bgt?aid=260417296154&wid=001&eno=01&mid=s00000000018015041000&mc=1"
+          width="350"
+          height="80"
+          alt="お名前.com"
+        />
+      </a>
+
+      {/* A8 計測用画像 */}
+      <img
+        src="https://www19.a8.net/0.gif?a8mat=4B1N9S+2JORXU+50+2HJT3L"
+        width="1"
+        height="1"
+        alt=""
+      />
+    </aside>
+  </>
   );
 }
