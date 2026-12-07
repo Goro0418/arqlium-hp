@@ -31,39 +31,39 @@ export default function HomePage() {
     <div className="site-layout">
       
       <main className="site-shell">
-      <header className="site-header">
-        <a href="#" className="brand" aria-label="Arqlium home">
-          Arql<span>ium</span>
-        </a>
-        <nav className="nav-links" aria-label="主要ナビゲーション">
-          <a href="#systems">サービス</a>
-          <a href="#approach">特徴</a>
-          <a href="#contact">試してみる</a>
-        </nav>
-      </header>
+        <header className="site-header">
+          <a href="#" className="brand" aria-label="Arqlium home">
+            Arql<span>ium</span>
+          </a>
+          <nav className="nav-links" aria-label="主要ナビゲーション">
+            <a href="#systems">サービス</a>
+            <a href="#approach">特徴</a>
+            <a href="#contact">試してみる</a>
+          </nav>
+        </header>
 
-      <section className="hero">
-        <div className="hero-copy">
-          <p className="eyebrow">AI receipt tools for households and small businesses</p>
-          <h1>レシートの面倒を、AIでかんたんに。</h1>
-          <p className="hero-lead">
-            Arqliumは、AI OCRでレシートを読み取って家計簿や経費用のデータに利用できるサービス
-            「レシートクラウド」を開発・運営しています。日常の小さな作業を軽くするWebサービスを目指しています。
-          </p>
-          <div className="hero-actions">
-            <a className="button primary" href="#systems">
-              サービスを見る
-            </a>
-            <a className="button secondary" href="https://arqlium-receipt.com">
-              レシート読み取りへ
-            </a>
+        <section className="hero">
+          <div className="hero-copy">
+            <p className="eyebrow">AI receipt tools for households and small businesses</p>
+            <h1>レシートの面倒を、AIでかんたんに。</h1>
+            <p className="hero-lead">
+              Arqliumは、AI OCRでレシートを読み取って家計簿や経費用のデータに利用できるサービス
+              「レシートクラウド」を開発・運営しています。日常の小さな作業を軽くするWebサービスを目指しています。
+            </p>
+            <div className="hero-actions">
+              <a className="button primary" href="#systems">
+                サービスを見る
+              </a>
+              <a className="button secondary" href="https://arqlium-receipt.com">
+                レシート読み取りへ
+              </a>
+            </div>
           </div>
-        </div>
 
-        <div
-          className="hero-visual"
-          aria-label="レシート読み取りサービスのイメージ"
-        >
+          <div
+            className="hero-visual"
+            aria-label="レシート読み取りサービスのイメージ"
+          >
           <div className="visual-topbar">
             <span />
             <span />
@@ -95,8 +95,8 @@ export default function HomePage() {
               </div>
             </div>
           </div>
-        </div>
-      </section>
+          </div>
+        </section>
 
       <section className="section intro" id="approach">
         <div>
@@ -172,7 +172,8 @@ export default function HomePage() {
         </div>
         <p>© 2026 Arqlium. All rights reserved.</p>
       </footer>
-    </main>
+      </main>
+
 
     {/* A8 お名前.com 広告 */}
     <aside className="floating-ad" aria-label="広告">
@@ -199,6 +200,6 @@ export default function HomePage() {
         alt=""
       />
     </aside>
-  </>
+  </div>
   );
 }
